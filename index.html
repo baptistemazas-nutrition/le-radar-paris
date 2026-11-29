@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Le Radar — Paris</title>
-<meta name="description" content="Chaque semaine, une sélection vérifiée des sorties parisiennes : concerts, soirées, stand-up, expos photo, restos branchés, plein air et ateliers, avec liens de réservation et options gratuites.">
+<meta name="description" content="Chaque semaine, une sélection vérifiée des sorties parisiennes : concerts, soirées, stand-up, expos photo, spectacles, ciné, restos, bars, marchés, balades et ateliers, avec liens de réservation et options gratuites.">
 <meta property="og:title" content="Le Radar — Paris">
 <meta property="og:description" content="Sélection hebdomadaire et vérifiée des sorties à Paris, avec liens de réservation directs et options gratuites.">
 <meta property="og:type" content="website">
@@ -86,7 +86,7 @@ footer{border-top:1px solid var(--line);background:var(--card)}
 <header class="hero">
   <div class="hero-in">
     <h1>LE RADAR — PARIS</h1>
-    <p class="hsub">Chaque semaine, une sélection vérifiée des sorties parisiennes à venir — concerts, soirées musicales, stand-up, expos photo &amp; art, restos branchés, plein air et ateliers — avec liens de réservation directs et de nombreuses options gratuites.</p>
+    <p class="hsub">Chaque semaine, une sélection vérifiée des sorties parisiennes à venir — concerts, soirées musicales, stand-up, spectacles, ciné, expos photo &amp; art, restos, bars, marchés, balades, sport et ateliers — avec liens de réservation directs et de nombreuses options gratuites.</p>
   </div>
 </header>
 
@@ -106,7 +106,7 @@ footer{border-top:1px solid var(--line);background:var(--card)}
 
 <footer>
   <div class="foot-in">
-    <p><strong>Le Radar — Paris</strong> est une sélection hebdomadaire de sorties à Paris et en proche banlieue : musique (électro, house, disco, funk, world, jazz), stand-up, expositions photo et art, restaurants et bars, glisse urbaine et ateliers créatifs, avec des options gratuites à chaque mise à jour.</p>
+    <p><strong>Le Radar — Paris</strong> est une sélection hebdomadaire de sorties à Paris et en proche banlieue : musique (électro, house, disco, funk, world, jazz), stand-up, spectacles, cinéma, expositions photo et art, restaurants, bars et brunchs, marchés de créateurs, balades, sport, glisse urbaine et ateliers créatifs, avec des options gratuites à chaque mise à jour.</p>
     <p>Les dates, horaires, tarifs et disponibilités sont relevés sur les sites et billetteries officiels au moment de la mise à jour et peuvent évoluer (jauge, report, annulation). Il est conseillé de vérifier la billetterie officielle avant de se déplacer. Les boutons renvoient directement vers les pages officielles des organisateurs et leurs billetteries.</p>
   </div>
 </footer>
@@ -127,6 +127,13 @@ const CATS = {
   ceram:{label:"🏺 Céramique",color:"#8a5a2b"},
   aqua:{label:"🎨 Aquarelle",color:"#4f46e5"},
   couture:{label:"🧵 Couture",color:"#db5a8a"},
+  spectacle:{label:"🎭 Spectacles",color:"#9333ea"},
+  cine:{label:"🎬 Ciné",color:"#1e293b"},
+  brunch:{label:"🥐 Brunch",color:"#d97706"},
+  bar:{label:"🍸 Bars",color:"#be185d"},
+  marche:{label:"🛍️ Marchés",color:"#15803d"},
+  balade:{label:"🗺️ Balades",color:"#0369a1"},
+  sport:{label:"🏃 Sport & bien-être",color:"#0d9488"},
   concert:{label:"🎟️ Concert",color:"#a16207"}
 };
 
@@ -147,7 +154,7 @@ const events = [
   "links": [
    {
     "t": "Infos",
-    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/342153-the-1867-world-s-fair-in-photographs-the-historical-exhibition-at-the-national-archives-in-paris",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/342153-a-free-immersive-exhibition-in-paris-explores-the-1867-universal-exposition-and-the-advent-of-photography",
     "buy": true
    }
   ],
@@ -1653,7 +1660,7 @@ const events = [
   ]
  },
  {
-  "cat": "food",
+  "cat": "marche",
   "title": "Feel Good Bigoud — pop-up breton de Noël",
   "date": "2026-12-10",
   "when": "Du jeu 10 au mer 16 déc · 11h–20h30 (fermé lun 14)",
@@ -1955,7 +1962,7 @@ const events = [
   "flex": true
  },
  {
-  "cat": "branche",
+  "cat": "balade",
   "title": "Odyssée lumineuse au Parc Floral",
   "date": null,
   "when": "Jusqu'au 24 janvier 2027 · en soirée",
@@ -1992,27 +1999,6 @@ const events = [
    {
     "t": "Présentation",
     "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/356842-polka-chef-martin-boland-s-first-very-promising-restaurant-in-republique",
-    "buy": true
-   }
-  ],
-  "flex": true
- },
- {
-  "cat": "food",
-  "title": "Le 6 — restaurant et boulangerie de Benoît Castel",
-  "date": null,
-  "when": "Nouvelle adresse",
-  "venue": "Paris 11e",
-  "arr": "11e",
-  "price": "à la carte",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Premier restaurant du pâtissier Benoît Castel, entre boulangerie, café et table.",
-  "links": [
-   {
-    "t": "Présentation",
-    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/357442-benoit-castel-the-world-s-best-pastry-chef-in-2026-opens-his-first-restaurant-in-paris",
     "buy": true
    }
   ],
@@ -2164,13 +2150,392 @@ const events = [
     "buy": false
    }
   ]
+ },
+ {
+  "cat": "spectacle",
+  "title": "Ten Thousand Hours — Gravity & Other Myths",
+  "date": "2026-12-02",
+  "when": "Du 2 au 26 déc",
+  "venue": "La Villette",
+  "arr": "19e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Huit acrobates australiens dans un spectacle de cirque sur le travail et la répétition, accessible dès 4 ans.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/357039-ten-thousand-hours-at-paris-8-acrobats-from-gravity-other-myths-at-la-villette",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-26"
+ },
+ {
+  "cat": "spectacle",
+  "title": "Rituals — Lifar, Binyamini, Pina Bausch",
+  "date": "2026-12-02",
+  "when": "Du 2 déc au 2 janv",
+  "venue": "Opéra Bastille",
+  "arr": "12e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée du Ballet de l'Opéra de Paris réunissant trois chorégraphes, avec un Boléro revisité.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/357075-rituals-by-lifar-binyamini-and-pina-bausch-at-the-opera-bastille",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-02"
+ },
+ {
+  "cat": "cine",
+  "title": "Dragons 2 en ciné-concert",
+  "date": "2026-12-03",
+  "when": "Jeu 3 & ven 4 déc · 20h30",
+  "venue": "Palais des Congrès, porte Maillot",
+  "arr": "17e",
+  "price": "dès 25 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Le film d'animation projeté sur grand écran, avec la partition jouée en direct par un orchestre.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/342299-dragons-2-the-movie-comes-to-life-in-a-cine-concert-at-the-palace-of-congress",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-04"
+ },
+ {
+  "cat": "balade",
+  "title": "Luminiscence — « Victor Hugo »",
+  "date": "2026-12-04",
+  "when": "Dès ven 4 déc · soirées 19h30–21h45 (orchestre live les sam 12, 19 et 26)",
+  "venue": "Église Saint-Paul-Saint-Louis, 99 rue Saint-Antoine",
+  "arr": "4e",
+  "price": "dès 15 €",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Spectacle son et lumière de 45 minutes sous la coupole baroque, avec la voix d'André Dussollier et un chœur en direct.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://luminiscence.com/paris/",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/357091-luminiscence-in-paris-2026-victor-hugo-at-the-heart-of-the-new-sound-and-light-show-at-the-church-of-saint-paul-saint-louis",
+    "buy": false
+   }
+  ],
+  "end": "2027-01-24"
+ },
+ {
+  "cat": "balade",
+  "title": "Parade lumineuse des marionnettes géantes",
+  "date": "2026-12-05",
+  "when": "Sam 5 déc",
+  "venue": "Parc de la Villette",
+  "arr": "19e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Défilé nocturne de marionnettes géantes illuminées à travers le parc.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/181224-noel-2026-a-paris-les-marionnettes-geantes-de-la-parade-lumineuse-debarquent-bientot-a-la-villette",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "marche",
+  "title": "Klin d'œil — marché de créateurs de Noël",
+  "date": "2026-12-12",
+  "when": "Sam 12 déc 11h–20h & dim 13 déc 11h–19h",
+  "venue": "Carreau du Temple, 4 rue Eugène-Spuller",
+  "arr": "3e",
+  "price": "Gratuit",
+  "fav": true,
+  "free": true,
+  "status": null,
+  "why": "Quatre-vingt-quinze créateurs (mode, déco, papeterie, bijoux) et des ateliers DIY sous la halle du Marais.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.paris.fr/evenements/klin-d-oeil-2026-117007",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-13"
+ },
+ {
+  "cat": "sport",
+  "title": "Paris Christmas Cup — 100 m nagés en costume",
+  "date": "2026-12-13",
+  "when": "Dim 13 déc · 14h–16h (village dès 13h)",
+  "venue": "Bassin de la Villette",
+  "arr": "19e",
+  "price": "20 € en solo, 40 à 60 € en équipe",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Course de nage en eau froide, non chronométrée et jugée sur les déguisements, en solo ou par équipes de deux à quatre.",
+  "links": [
+   {
+    "t": "S'inscrire",
+    "u": "https://open-swim.com/fr/evenement/coupe-de-noel-paris/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "cine",
+  "title": "Intouchables en ciné-concert",
+  "date": "2026-12-18",
+  "when": "Ven 18 déc · 20h",
+  "venue": "Salle Pleyel",
+  "arr": "8e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Le film projeté avec la musique de Ludovico Einaudi jouée en direct par l'Orchestre Colonne.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/356114-the-intouchables-in-concert-with-the-orchestre-colonne-at-salle-pleyel",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "spectacle",
+  "title": "Sentinelles — Jean-François Sivadier",
+  "date": "2026-12-17",
+  "when": "Du 17 au 29 déc",
+  "venue": "Athénée Théâtre Louis-Jouvet",
+  "arr": "9e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Pièce sur trois jeunes pianistes confrontés à leur art et à leur amitié.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/theater/articles/307153-sentinels-at-the-athenee-theatre-louis-jouvet-three-pianists-face-their-art",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-29"
+ },
+ {
+  "cat": "spectacle",
+  "title": "Chill in the City — cypher de breaking",
+  "date": "2026-12-19",
+  "when": "Sam 19 déc",
+  "venue": "Chaillot – Théâtre national de la danse",
+  "arr": "16e",
+  "price": "Gratuit (sur inscription)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Cercle de breaking où les danseurs s'affrontent en duo, en accès libre.",
+  "links": [
+   {
+    "t": "Infos & inscription",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/358488-chill-in-the-city-at-chaillot-breaking-is-danced-in-pairs-in-the-circle",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "cine",
+  "title": "Alexandre Arcady — Symphonique Célébration",
+  "date": "2026-12-20",
+  "when": "Dim 20 déc · 20h",
+  "venue": "Palais des Congrès, porte Maillot",
+  "arr": "17e",
+  "price": "dès 41,30 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Ciné-concert symphonique autour des films du réalisateur, joué par l'Iconic Symphonic Orchestra.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://billetterie.palaisdescongresdeparis.com/fr/manifestation/211/alexandre_arcady_symphonique_celebration",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "brunch",
+  "title": "Brunch du 1er janvier au Sofitel Paris Baltimore",
+  "date": "2027-01-01",
+  "when": "Ven 1er janv",
+  "venue": "Sofitel Paris Baltimore Tour Eiffel",
+  "arr": "16e",
+  "price": "59 € (enfant 36 €)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Buffet, plat au choix et desserts maison pour le premier jour de l'année.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/359340-buffet-and-fish-and-chips-at-the-sofitel-paris-baltimore-s-2027-new-year-s-brunch",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "marche",
+  "title": "Pop-up de Noël des Ateliers de Paris",
+  "date": null,
+  "when": "Jusqu'au 20 décembre · 11h–19h",
+  "venue": "Galerie des Ateliers de Paris, 30 rue du Faubourg-Saint-Antoine",
+  "arr": "12e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Boutique éphémère de créateurs fabriqués à Paris, renouvelée chaque semaine.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.paris.fr/evenements/pop-up-de-noel-a-la-galerie-des-ateliers-de-paris-127682",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-20",
+  "flex": true
+ },
+ {
+  "cat": "balade",
+  "title": "Nuits indiennes — parcours lumineux",
+  "date": null,
+  "when": "Jusqu'au 21 février 2027 · en soirée",
+  "venue": "Jardin d'Acclimatation",
+  "arr": "16e",
+  "price": "voir billetterie (18 € adulte)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Parcours nocturne de quelque 2 000 lanternes à travers le jardin.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://www.jardindacclimatation.fr/nuits-indiennes",
+    "buy": true
+   }
+  ],
+  "end": "2027-02-21",
+  "flex": true
+ },
+ {
+  "cat": "bar",
+  "title": "Superfine — bar à cocktails",
+  "date": null,
+  "when": "Nouvelle adresse",
+  "venue": "Ancien Motel, Paris 11e",
+  "arr": "11e",
+  "price": "à la carte",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Bar à cocktails de niveau compétition, avec petites assiettes, à la place de l'ancien Motel.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/bars-cafes/articles/333300-superfine-the-competition-style-cocktail-bar-replaces-the-motel",
+    "buy": true
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "bar",
+  "title": "Carlito's — bar à tapas au feu de bois",
+  "date": null,
+  "when": "Nouvelle adresse",
+  "venue": "Le Marais",
+  "arr": "3e",
+  "price": "à la carte",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Tapas cuites au feu de bois, cocktails inventifs et assiettes à partager.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/bars-cafes/articles/348583-carlito-s-the-wood-fired-tapas-bar-that-wakes-the-marsh",
+    "buy": true
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "brunch",
+  "title": "Parenthèse Brunch",
+  "date": null,
+  "when": "Brunch tous les jours",
+  "venue": "Paris 10e",
+  "arr": "10e",
+  "price": "petit budget",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Café dédié au brunch, servi toute la semaine, généreux et abordable.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/289368-parenthese-brunch-the-inexpensive-gourmet-brunch-all-week-long",
+    "buy": true
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "sport",
+  "title": "ÔZENHIT — piscine, sauna et cours",
+  "date": null,
+  "when": "Toute la semaine",
+  "venue": "Paris 4e",
+  "arr": "4e",
+  "price": "voir tarifs",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Club de 2 000 m² avec bassin de 20 m, sauna, hammam, yoga, Pilates et cycling.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/305737-ozenhit-in-paris-4th-arrondissement-pool-sauna-and-classes-to-get-back-into-sport",
+    "buy": true
+   }
+  ],
+  "flex": true
  }
 ];
 
 const FILTERS = [
   ["all","Tout"],["fav","★ Coups de cœur"],["free","🆓 Gratuit"],["concert","🎟️ Concerts"],
   ["electro","🎧 Électro/Techno"],["disco","🎶 Disco/House"],["funk","🎷 Funk/Soul"],["world","🌍 World/Latin"],["jazz","🎺 Jazz"],
-  ["standup","🎤 Stand-up"],["photo","📷 Photo"],["expo","🖼️ Expo"],["food","🍽️ Resto/Food"],["branche","✨ Branché"],["glisse","🛼 Glisse"],
+  ["standup","🎤 Stand-up"],["spectacle","🎭 Spectacles"],["cine","🎬 Ciné"],["photo","📷 Photo"],["expo","🖼️ Expo"],["food","🍽️ Resto/Food"],["brunch","🥐 Brunch"],["bar","🍸 Bars"],["branche","✨ Branché"],["marche","🛍️ Marchés"],["balade","🗺️ Balades"],["sport","🏃 Sport & bien-être"],["glisse","🛼 Glisse"],
   ["ceram","🏺 Céramique"],["aqua","🎨 Aquarelle"],["couture","🧵 Couture"]
 ];
 const MONTHS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
