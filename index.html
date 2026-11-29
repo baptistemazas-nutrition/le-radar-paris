@@ -6,6 +6,8 @@
 <meta property="og:description" content="Sélection hebdomadaire et vérifiée des sorties à Paris, avec liens de réservation directs et options gratuites.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://baptistemazas-nutrition.github.io/le-radar-paris/">
+<link rel="canonical" href="https://baptistemazas-nutrition.github.io/le-radar-paris/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#7b4dff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%A1%3C/text%3E%3C/svg%3E">
@@ -79,6 +81,8 @@ footer{border-top:1px solid var(--line);background:var(--card)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
+</head>
+<body>
 <header class="hero">
   <div class="hero-in">
     <h1>LE RADAR — PARIS</h1>
@@ -126,496 +130,15 @@ const CATS = {
   concert:{label:"🎟️ Concert",color:"#a16207"}
 };
 
+
 const events = [
- {
-  "cat": "jazz",
-  "title": "Hommage à Art Blakey avec les Blakettes + jam session",
-  "date": "2026-10-26",
-  "when": "Lun 26 oct · 19h30–21h30",
-  "venue": "Sunside, rue des Lombards",
-  "arr": "1er",
-  "price": "Gratuit (entrée libre)",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Hard bop et répertoire des Jazz Messengers, suivis d'une jam ouverte aux musiciens : le rendez-vous du lundi des clubs des Lombards.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sunset-sunside.com/concert/hommage-a-art-blakey-avec-les-blakettes-jam-sessionhommage-a-freddie-hubbard-avec-fabien-mary-jam-2/",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "world",
-  "title": "Halle aux Oliviers : Drissa Dembelé & Losso Keïta (voix, balafon, kora)",
-  "date": "2026-10-29",
-  "when": "Jeu 29 oct · 20h–22h",
-  "venue": "La Bellevilloise, Halle aux Oliviers",
-  "arr": "20e",
-  "price": "Gratuit, réservation conseillée (2 € par couvert pour les artistes)",
-  "fav": true,
-  "free": true,
-  "status": null,
-  "why": "Duo burkinabé issu de la tradition griotte : voix, balafon, kora et djembé, entre musiques d'Afrique de l'Ouest et jazz contemporain.",
-  "links": [
-   {
-    "t": "Réserver une table",
-    "u": "https://bookings.zenchef.com/results?rid=349712&pid=1001",
-    "buy": true
-   },
-   {
-    "t": "Page de la soirée",
-    "u": "https://www.labellevilloise.com/evenement/halle-aux-oliviers-drissa-dembele/",
-    "buy": false
-   }
-  ]
- },
- {
-  "cat": "world",
-  "title": "Deep Forest",
-  "date": "2026-10-30",
-  "when": "Ven 30 oct · 20h–22h",
-  "venue": "Sunset, rue des Lombards",
-  "arr": "1er",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Le projet d'electronica ethnique et ambient connu pour ses mélanges de voix du monde et de beats, en concert au club des Lombards.",
-  "links": [
-   {
-    "t": "Infos & réservation",
-    "u": "https://www.sunset-sunside.com/concert/deep-forest/",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "electro",
-  "title": "Babylon Halloween : Marten Lou, Nomis, Villanova, Melittah",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct · 22h–5h30 (costume obligatoire)",
-  "venue": "Palais Brongniart",
-  "arr": "2e",
-  "price": "dès 31,50 €",
-  "fav": true,
-  "free": false,
-  "status": null,
-  "why": "Nuit house dans l'ancien palais de la Bourse : Marten Lou y joue deep house, melodic house et indie dance, avec scénographie, lumières et son sur mesure.",
-  "links": [
-   {
-    "t": "Billets",
-    "u": "https://shotgun.live/fr/events/babylon-halloween-edition-2",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "disco",
-  "title": "House Freaks Halloween : Robert Owens, Sofia, Patrick Vidal, Supplément Groove",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct · 22h–5h30",
-  "venue": "Djoon, bd Vincent-Auriol",
-  "arr": "13e",
-  "price": "20 € sur place",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Nuit d'Halloween autour de Robert Owens, voix historique de la house de Chicago, entouré de DJ parisiens entre house, disco, funk et soul.",
-  "links": [
-   {
-    "t": "Billets",
-    "u": "https://shotgun.live/en/events/31-octobre-2026",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "world",
-  "title": "Fiesta de los Muertos",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct · jusqu'à 6h",
-  "venue": "La Bellevilloise",
-  "arr": "20e",
-  "price": "dès 13 €",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Nuit latine sur quatre espaces : cumbia et salsa en live, zone reggaeton et baile funk, salle salsa-bachata et ring de lucha libre.",
-  "links": [
-   {
-    "t": "Infos & billets",
-    "u": "https://www.labellevilloise.com/evenement/fiesta-de-los-muertos-2/",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "electro",
-  "title": "RAW × SETH Halloween : Hadone, Vel, Fenim0re, Exos (live), GABBOR…",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct · 22h–8h",
-  "venue": "Paris Dojo, av. de la Porte de Châtillon",
-  "arr": "14e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Dix heures de techno avec sept artistes dont un live d'Exos, pour une nuit d'Halloween sous le signe du son dur.",
-  "links": [
-   {
-    "t": "Billets",
-    "u": "https://shotgun.live/fr/events/raw-halloween-2026",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "branche",
-  "title": "Halloween « Freak Show » à Fluctuart",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct · jusqu'à 2h",
-  "venue": "Fluctuart, Port du Gros Caillou (péniche)",
-  "arr": "7e",
-  "price": "Gratuit (sur inscription)",
-  "fav": true,
-  "free": true,
-  "status": null,
-  "why": "Soirée costumée sur le centre d'art urbain flottant, avec électro-house et exposition [IN]IMAGINABLE consacrée au lowbrow et au pop surréalisme.",
-  "links": [
-   {
-    "t": "S'inscrire",
-    "u": "https://shotgun.live/fr/events/halloween-party-freak-show",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "branche",
-  "title": "Yōkai Matsuri : festival japonais d'Halloween",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct 11h–20h puis soirée 19h30–2h · dim 1er nov 11h–22h",
-  "venue": "La Petite Halle de La Villette, av. Jean-Jaurès",
-  "arr": "19e",
-  "price": "Gratuit en journée · soirée du 31 : 16 € (18 € sur place)",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Folklore japonais, costumes, performances et musique : accès libre en journée ; défilé et soirée du 31 sur billet.",
-  "links": [
-   {
-    "t": "Billets soirée",
-    "u": "https://shotgun.live/en/events/festival-yokai-matsuri-le-grand-rituel-final",
-    "buy": true
-   },
-   {
-    "t": "Site du lieu",
-    "u": "https://www.lapetitehalle.com/evenement/festival-yokai-matsuri-le-grand-rituel-final-1er-jour/",
-    "buy": false
-   }
-  ]
- },
- {
-  "cat": "standup",
-  "title": "La Troupe du Jamel Comedy Club",
-  "date": "2026-11-01",
-  "when": "Dim 1er nov · 18h (séances jeu→dim)",
-  "venue": "Le Comedy Club, bd Bonne-Nouvelle",
-  "arr": "2e/9e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Plateau de stand-up de la troupe du Jamel Comedy Club, programmé en week-end.",
-  "links": [
-   {
-    "t": "Réserver",
-    "u": "https://lecomedyclub.com/evenements/la-troupe-du-jamel-comedy-club-2026-weekend/2026-11-01/1/",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "electro",
-  "title": "Pitchfork Music Festival Paris 2026",
-  "date": "2026-11-02",
-  "when": "Lun 2 → dim 8 nov · une dizaine de salles",
-  "venue": "Badaboum, Trabendo, Élysée Montmartre, Café de la Danse, Silencio, Supersonic…",
-  "arr": "Multi-lieux",
-  "price": "voir billetterie (DICE)",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Semaine de concerts indie, électroniques et expérimentaux (DIIV, Iceage, Lido Pimienta, Headache…) et soirées club avec Cinthie, George Daniel et Zorza.",
-  "links": [
-   {
-    "t": "Programme & billets",
-    "u": "https://pitchforkmusicfestival.fr/",
-    "buy": true
-   }
-  ],
-  "end": "2026-11-08"
- },
- {
-  "cat": "photo",
-  "title": "Paris1 : The Poetics of Photography (Mark Heier)",
-  "date": "2026-11-02",
-  "when": "Du 2 au 14 nov (Semaine de la photo)",
-  "venue": "Studio Harcourt",
-  "arr": "Paris",
-  "price": "Gratuit",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Exposition gratuite du photographe Mark Heier au célèbre studio de portrait, pendant la semaine de la photographie.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/351308-exhibition-paris1-the-poetics-of-photography-by-mark-heier-at-studio-harcourt",
-    "buy": true
-   }
-  ],
-  "end": "2026-11-14"
- },
- {
-  "cat": "expo",
-  "title": "Mimi Cracra, rétrospective d'Agnès Rosenstiehl",
-  "date": "2026-11-03",
-  "when": "Dès mar 3 nov (jusqu'au 25 janv.)",
-  "venue": "BnF François-Mitterrand",
-  "arr": "13e",
-  "price": "Gratuit",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Rétrospective consacrée à la créatrice de Mimi Cracra, figure de l'illustration jeunesse.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/354903-the-creator-of-mimi-cracra-is-honored-in-an-exhibition-at-the-bnf-francois-mitterrand",
-    "buy": true
-   }
-  ],
-  "end": "2027-01-25"
- },
- {
-  "cat": "photo",
-  "title": "Louvre Photo",
-  "date": "2026-11-04",
-  "when": "Dès mer 4 nov (jusqu'au 3 mai)",
-  "venue": "Musée du Louvre",
-  "arr": "1er",
-  "price": "inclus dans le billet du musée",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Exposition consacrée à la façon dont le musée inspire les photographes.",
-  "links": [
-   {
-    "t": "Page officielle",
-    "u": "https://www.louvre.fr/expositions-et-evenements/expositions/louvre-photo",
-    "buy": true
-   }
-  ],
-  "end": "2027-05-03"
- },
- {
-  "cat": "photo",
-  "title": "PhotoSaintGermain 2026 : parcours photo dans le quartier",
-  "date": "2026-11-05",
-  "when": "Du 5 au 28 nov",
-  "venue": "Saint-Germain-des-Prés (plus de 30 lieux)",
-  "arr": "6e",
-  "price": "Gratuit",
-  "fav": true,
-  "free": true,
-  "status": null,
-  "why": "15e édition du festival : galeries, librairies, musées et hôtels accueillent expositions, rencontres et signatures autour de la photographie.",
-  "links": [
-   {
-    "t": "Site officiel",
-    "u": "https://www.photosaintgermain.com/",
-    "buy": true
-   }
-  ],
-  "end": "2026-11-28"
- },
- {
-  "cat": "disco",
-  "title": "La Mona – Disco to Techno : Maurice Fulton, Céline B, Nick V",
-  "date": "2026-11-06",
-  "when": "Ven 6 nov · 22h–5h30",
-  "venue": "La Bellevilloise, Le Club",
-  "arr": "20e",
-  "price": "19 € sur place (voir billetterie en ligne)",
-  "fav": true,
-  "free": false,
-  "status": null,
-  "why": "Maurice Fulton (house expérimentale, disco déviante) en salle principale, Céline B en renfort, plus cours de whacking à l'ouverture.",
-  "links": [
-   {
-    "t": "Billets",
-    "u": "https://shotgun.live/fr/events/la-mona-06-11-26",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "disco",
-  "title": "Musicology : Will & Paco / Paris a le Groove",
-  "date": "2026-11-07",
-  "when": "Sam 7 nov · 23h–5h30",
-  "venue": "La Bellevilloise, Le Club",
-  "arr": "20e",
-  "price": "dès 11 €",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Soirée mensuelle : disco, soul, house, rap et R&B dans une salle, funk, soul old school, hip-hop, latin et afro dans l'autre.",
-  "links": [
-   {
-    "t": "Billets",
-    "u": "https://shotgun.live/events/musicology-07-11-26",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "expo",
-  "title": "Nocturne gratuite à la Bourse de Commerce",
-  "date": "2026-11-07",
-  "when": "Sam 7 nov · environ 17h–21h",
-  "venue": "Bourse de Commerce – Pinault Collection, 2 rue de Viarmes",
-  "arr": "1er",
-  "price": "Gratuit (réservation, places vite épuisées)",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Nocturne gratuite programmée le premier samedi de chaque mois dans le musée installé dans l'ancienne Bourse de commerce ; horaires à confirmer auprès du lieu.",
-  "links": [
-   {
-    "t": "Site officiel",
-    "u": "https://www.pinaultcollection.com/fr/boursedecommerce",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "branche",
-  "title": "Zombie Walk Paris 2026",
-  "date": "2026-11-07",
-  "when": "Sam 7 nov",
-  "venue": "Rues de Paris",
-  "arr": "Paris",
-  "price": "Gratuit",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Déambulation costumée gratuite dans les rues de Paris, ouverte à toutes et à tous.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56274-zombie-walk-2026-the-living-dead-invade-paris-on-november-7",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "photo",
-  "title": "Paris Photo 2026",
-  "date": "2026-11-12",
-  "when": "Jeu 12 → dim 15 nov · 13h–20h (dim 19h)",
-  "venue": "Grand Palais",
-  "arr": "8e",
-  "price": "voir billetterie",
-  "fav": true,
-  "free": false,
-  "status": null,
-  "why": "La grande foire internationale de la photographie, avec galeries, éditeurs et rencontres.",
-  "links": [
-   {
-    "t": "Billetterie",
-    "u": "https://www.parisphoto.com/fr-fr/info/billetterie.html",
-    "buy": true
-   },
-   {
-    "t": "Site officiel",
-    "u": "https://www.parisphoto.com/fr-fr.html",
-    "buy": false
-   }
-  ],
-  "end": "2026-11-15"
- },
- {
-  "cat": "funk",
-  "title": "Free Your Funk × Club Coco : Another Taste (live), DJ Spinna, Coco María",
-  "date": "2026-11-14",
-  "when": "Sam 14 nov · 22h–5h30",
-  "venue": "La Bellevilloise, Le Club & Le Forum",
-  "arr": "20e",
-  "price": "25 € avant 0h30, 20 € après (sur place)",
-  "fav": true,
-  "free": false,
-  "status": null,
-  "why": "Le groupe néerlandais Another Taste en live, la sélectrice Coco María entre salsa et MPB, puis DJ Spinna de 2h à la fermeture.",
-  "links": [
-   {
-    "t": "Billets",
-    "u": "https://shotgun.live/events/fyf-club-coco-14-11-26",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "expo",
-  "title": "Festival de street art de La Poste du Louvre",
-  "date": "2026-11-14",
-  "when": "Du 14 au 22 nov",
-  "venue": "La Poste du Louvre",
-  "arr": "1er",
-  "price": "Gratuit",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "4e édition d'un festival gratuit d'art urbain dans l'ancien hôtel des postes.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/303019-free-street-art-festival-at-la-poste-du-louvre-in-2026-the-programme",
-    "buy": true
-   }
-  ],
-  "end": "2026-11-22"
- },
- {
-  "cat": "glisse",
-  "title": "ElectroRoller « Roller Party »",
-  "date": "2026-11-20",
-  "when": "Ven 20 nov",
-  "venue": "La Bellevilloise",
-  "arr": "20e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Soirée roller et musique électronique dans la grande salle de Ménilmontant.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.labellevilloise.com/evenement/electroroller-roller-party/",
-    "buy": true
-   }
-  ]
- },
  {
   "cat": "expo",
   "title": "1867, l'Exposition universelle et l'avènement de la photographie",
-  "date": "2026-11-25",
-  "when": "Dès mer 25 nov (jusqu'au 22 févr.)",
+  "date": null,
+  "when": "Jusqu'au 22 février 2027",
   "venue": "Archives nationales",
-  "arr": "Paris",
+  "arr": "3e",
   "price": "Gratuit",
   "fav": false,
   "free": true,
@@ -628,84 +151,166 @@ const events = [
     "buy": true
    }
   ],
-  "end": "2027-02-22"
+  "end": "2027-02-22",
+  "flex": true
  },
  {
-  "cat": "disco",
-  "title": "Miss Monique presents Biorhythm",
-  "date": "2026-11-27",
-  "when": "Ven 27 nov · 23h–6h",
-  "venue": "Phantom, bd de Bercy",
-  "arr": "12e",
-  "price": "voir billetterie",
+  "cat": "ceram",
+  "title": "Utile — marché de l'objet céramique n°12",
+  "date": "2026-11-29",
+  "when": "Dim 29 nov · 12h–20h (aujourd'hui)",
+  "venue": "La Bellevilloise, Le Loft",
+  "arr": "20e",
+  "price": "2 € (sur place)",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "La DJ ukrainienne Miss Monique présente son concept entre melodic house et techno, dans le club de Bercy.",
+  "why": "Marché de céramistes indépendants : vaisselle, objets en terre et pièces uniques.",
   "links": [
    {
-    "t": "Billets",
-    "u": "https://shotgun.live/fr/events/miss-monique-presents-biorhythm",
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/utile-marche-de-lobjet-ceramique-n12/",
     "buy": true
    }
   ]
  },
  {
-  "cat": "branche",
-  "title": "PAGE(S) 2026 – salon du livre d'artiste",
-  "date": "2026-11-27",
-  "when": "Ven 27 nov 14h–20h · sam 28 11h–20h · dim 29 11h–19h",
-  "venue": "Palais de la Femme, rue de Charonne",
-  "arr": "11e",
-  "price": "Gratuit",
+  "cat": "jazz",
+  "title": "Hommage à Milton Nascimento + Jam Brésil",
+  "date": "2026-11-30",
+  "when": "Lun 30 nov · 19h30 & 21h30",
+  "venue": "Sunset, rue des Lombards",
+  "arr": "1er",
+  "price": "Gratuit (entrée libre, consommation obligatoire)",
   "fav": false,
   "free": true,
   "status": null,
-  "why": "Salon gratuit consacré aux livres d'artistes et à l'édition indépendante, avec annonce du prix PAGE(S) le samedi à 18h.",
+  "why": "Hommage au compositeur brésilien avec la chanteuse Bruna Hetzel, puis jam ouverte.",
   "links": [
    {
-    "t": "Site officiel",
-    "u": "https://salon-pages.com/",
+    "t": "Infos",
+    "u": "https://www.sunset-sunside.com/concert/hommage-milton-nascimento-avec-bruna-hetzel-jam-bresil/",
     "buy": true
    }
-  ],
-  "end": "2026-11-29"
+  ]
  },
  {
-  "cat": "disco",
-  "title": "Marco Castello (live avec son groupe)",
-  "date": "2026-12-07",
-  "when": "Lun 7 déc · portes 19h30",
-  "venue": "La Bellevilloise, Le Club",
-  "arr": "20e",
-  "price": "dès 28 € en ligne (30 € sur place)",
+  "cat": "expo",
+  "title": "Machine arrière #3 : Autochrome",
+  "date": "2026-12-01",
+  "when": "Dès mar 1er déc (jusqu'en oct. 2027)",
+  "venue": "Cité des sciences et de l'industrie",
+  "arr": "19e",
+  "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Le chanteur et multi-instrumentiste sicilien revient avec son groupe, entre soul, jazz et pop solaire.",
+  "why": "Exposition sur les débuts de la photographie couleur et le procédé autochrome des frères Lumière.",
   "links": [
    {
-    "t": "Billets (DICE)",
-    "u": "https://dice.fm/partner/tickets/event/dkp8ee-marco-castello-eu-tour-7th-dec-la-bellevilloise-paris-tickets",
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/349272-rear-machine-3-the-exhibition-on-the-early-days-of-color-photography-at-the-cite-des-sciences",
+    "buy": true
+   }
+  ],
+  "end": "2027-10-31"
+ },
+ {
+  "cat": "expo",
+  "title": "Le musée imaginaire d'Oli",
+  "date": "2026-12-02",
+  "when": "Dès mer 2 déc (jusqu'au 21 févr.)",
+  "venue": "Grand Palais",
+  "arr": "8e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Exposition immersive et sensorielle imaginée par le rappeur Oli, sous la verrière du Grand Palais.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/347574-oli-s-imaginary-museum-the-rapper-s-immersive-sensory-exhibition-at-the-grand-palais",
+    "buy": true
+   }
+  ],
+  "end": "2027-02-21"
+ },
+ {
+  "cat": "electro",
+  "title": "VITESS live band — La Gaîté Lyrique",
+  "date": "2026-12-04",
+  "when": "Ven 4 déc · portes 19h30, concert 21h",
+  "venue": "La Gaîté Lyrique, rue Papin",
+  "arr": "3e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Le projet électronique VITESS en formule live band au centre des cultures numériques.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/vitess-live-band-a-la-gaite-lyrique",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "electro",
+  "title": "Melodic in Paris : Archie Hamilton, Maggy Smiss",
+  "date": "2026-12-05",
+  "when": "Sam 5 déc · dès 23h30",
+  "venue": "La Java, rue du Faubourg-du-Temple",
+  "arr": "10e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Nuit house et tech-house dans le dancing historique de Belleville.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/melodic-in-paris-archie-hamilton-maggy-smiss-more",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "funk",
+  "title": "Musicology — premier samedi du mois",
+  "date": "2026-12-05",
+  "when": "Sam 5 déc · 23h–5h30",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "dès 11 € (15 € sur place)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Rendez-vous mensuel autour du R&B, de la soul, du funk et de la house, sur deux salles.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://www.labellevilloise.com/evenement/musicology/",
     "buy": true
    }
   ]
  },
  {
   "cat": "food",
-  "title": "Mi-Livre Mi-Raisin – salon du livre et du vin",
+  "title": "Mi-Livre Mi-Raisin — salon du livre et du vin",
   "date": "2026-12-05",
-  "when": "Sam 5 & dim 6 déc",
-  "venue": "La Bellevilloise",
+  "when": "Sam 5 & dim 6 déc · 11h–20h",
+  "venue": "La Bellevilloise, Le Loft",
   "arr": "20e",
-  "price": "voir billetterie",
+  "price": "10 € la journée (15 € les 2 jours)",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Rendez-vous de vignerons, de maisons d'édition et d'auteurs dans le grand espace de La Bellevilloise.",
+  "why": "Vignerons nature, maisons d'édition et auteurs réunis le temps d'un week-end.",
   "links": [
    {
-    "t": "Infos & billets",
+    "t": "Billets",
     "u": "https://www.labellevilloise.com/evenement/mi-livre-mi-raisin-2/",
     "buy": true
    }
@@ -714,20 +319,326 @@ const events = [
  },
  {
   "cat": "jazz",
-  "title": "Jim Snidero Quartet",
-  "date": "2026-10-31",
-  "when": "Sam 31 oct · 21h30",
+  "title": "Pianissimo : hommage à Duke Ellington + jam session",
+  "date": "2026-12-07",
+  "when": "Lun 7 déc · 19h30 & 21h30",
   "venue": "Sunside, rue des Lombards",
   "arr": "1er",
+  "price": "Gratuit (entrée libre, consommation obligatoire)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Le pianiste Laurent Courthaliac célèbre Duke Ellington, puis jam ouverte.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sunset-sunside.com/concert/hommage-a-duke-ellington-avec-laurent-courthaliac-jam-session/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "world",
+  "title": "NYOKOBOP Festival — Tasha & Tracie, Deize Tigrona",
+  "date": "2026-12-09",
+  "when": "Mer 9 déc · 20h",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "22 € sur place (prévente : voir billetterie)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Festival de funk carioca et de musiques afro-brésiliennes avec deux figures de la scène de Rio et São Paulo.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/nyokobop-festival-09-12-26",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "photo",
+  "title": "Girls — adolescence, mode et rébellion",
+  "date": "2026-12-09",
+  "when": "Dès mer 9 déc (jusqu'au 21 mars)",
+  "venue": "Grand Palais",
+  "arr": "8e",
   "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Le saxophoniste new-yorkais en quartet au club des Lombards, dans la tradition du hard bop.",
+  "why": "Exposition plurielle mêlant photographie, mode et cinéma autour de l'adolescence au féminin.",
   "links": [
    {
-    "t": "Infos & réservation",
-    "u": "https://www.sunset-sunside.com/concert/jim-snidero-quartet/",
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/349332-girls-adolescence-fashion-and-rebellion-a-plural-exhibition-at-the-grand-palais",
+    "buy": true
+   }
+  ],
+  "end": "2027-03-21"
+ },
+ {
+  "cat": "world",
+  "title": "Barbès Café, la suite — cabaret musical",
+  "date": "2026-12-10",
+  "when": "Du 10 au 26 déc · 20h (dim 17h)",
+  "venue": "Cabaret Sauvage, 59 bd Macdonald",
+  "arr": "19e",
+  "price": "12 € (early bird) à 25 €",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Suite du cabaret musical Barbès Café : théâtre et chansons portés par un orchestre live de sept musiciens.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/353936-barbes-cafe-la-suite-a-musical-cabaret-at-cabaret-sauvage",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-26"
+ },
+ {
+  "cat": "disco",
+  "title": "Tonic Walter II Tour — Central Chapelle",
+  "date": "2026-12-11",
+  "when": "Ven 11 déc · 20h",
+  "venue": "Central Chapelle, esplanade Alice-Milliat",
+  "arr": "18e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Live deep house et dance dans la nouvelle salle du quartier de la Chapelle.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/tonic-walter-central-chapelle",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "electro",
+  "title": "FIP 360 — Kittin, HAAi",
+  "date": "2026-12-12",
+  "when": "Sam 12 déc · 18h–minuit",
+  "venue": "Les Grandes Serres de Pantin",
+  "arr": "Pantin (93) · métro Hoche (ligne 5)",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée électronique immersive de la radio FIP avec la pionnière de l'électroclash Kittin et la productrice HAAi.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/fip-360-grandes-serres-de-pantin",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "glisse",
+  "title": "Grand Palais des Glaces",
+  "date": "2026-12-12",
+  "when": "Du 12 déc au 6 janv",
+  "venue": "Grand Palais, Nef",
+  "arr": "8e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Patinoire géante sous la verrière de la Nef, avec nocturnes DJ.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-06"
+ },
+ {
+  "cat": "branche",
+  "title": "Marché de Noël médiéval de Provins",
+  "date": "2026-12-12",
+  "when": "Sam 12 & dim 13 déc",
+  "venue": "Provins (77) · ~1h30 en Transilien P depuis Paris-Est",
+  "arr": "Échappée IDF",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Marché de Noël médiéval dans la cité classée à l'UNESCO, avec animations en costume.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/45903-provins-2026-christmas-medieval-market-and-its-lineup-of-activities-to-travel-back-in-time",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-13"
+ },
+ {
+  "cat": "jazz",
+  "title": "Soirée ARPEJ",
+  "date": "2026-12-15",
+  "when": "Mar 15 déc · 20h",
+  "venue": "Sunset, rue des Lombards",
+  "arr": "1er",
+  "price": "Gratuit (entrée libre, consommation obligatoire)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Soirée de jeunes musiciens de la scène jazz parisienne.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sunset-sunside.com/concert/soiree-arpej-9/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "standup",
+  "title": "Jason Brokerss — « Grands garçons » (mise en scène Fary)",
+  "date": "2026-12-15",
+  "when": "Mar 15 & mer 16 déc",
+  "venue": "Studio de l'Ermitage",
+  "arr": "20e",
+  "price": "32 €",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Seul-en-scène de l'humoriste Jason Brokerss, mis en scène par Fary, pour deux dates à Ménilmontant.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://www.offi.fr/theatre/studio-de-lermitage-3207/jason-brokerss-grands-garcons-102679.html",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-16"
+ },
+ {
+  "cat": "photo",
+  "title": "Mika Ninagawa — « Alive with Shadows »",
+  "date": "2026-12-16",
+  "when": "Dès mer 16 déc (jusqu'au 21 mars)",
+  "venue": "Grand Palais",
+  "arr": "8e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "L'univers pop et saturé de couleurs de la photographe et réalisatrice japonaise.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/351131-mika-ninagawa-the-pop-and-poetic-universe-of-the-japanese-artist-is-on-display-at-the-grand-palais",
+    "buy": true
+   }
+  ],
+  "end": "2027-03-21"
+ },
+ {
+  "cat": "electro",
+  "title": "Adriatique — Cité du Cinéma",
+  "date": "2026-12-18",
+  "when": "Ven 18 déc · 23h–6h",
+  "venue": "Cité du Cinéma, 20 rue Ampère",
+  "arr": "Saint-Denis (93) · RER D Stade de France",
+  "price": "voir billetterie",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Le duo suisse de techno mélodique, référence du label Siamese, dans la nef de la Cité du Cinéma.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/adriatique-cite-du-cinema-paris",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "electro",
+  "title": "Flash Cocotte",
+  "date": "2026-12-18",
+  "when": "Ven 18 déc · dès 23h59",
+  "venue": "La Machine du Moulin Rouge",
+  "arr": "18e",
+  "price": "dès 14,56 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée club électro et techno, institution de la nuit parisienne.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/en/events/flashcocotte-18122026",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "disco",
+  "title": "Decius + guest",
+  "date": "2026-12-18",
+  "when": "Ven 18 déc · 19h",
+  "venue": "Petit Bain, port de la Gare",
+  "arr": "13e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Acid house, nu-disco et techno par le groupe londonien Decius.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/decius-guest",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "funk",
+  "title": "Free Your Funk : Quantic & Friends (Xmas party)",
+  "date": "2026-12-19",
+  "when": "Sam 19 déc · 23h–5h30",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "dès 19,50 € (20 € sur place)",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Soirée de Noël funk, soul et latin autour du producteur et multi-instrumentiste Quantic.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://www.labellevilloise.com/evenement/free-your-funk-xmas-party-power-quantic-friends/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "jazz",
+  "title": "Hommage à Stan Getz avec David Sauzay + jam",
+  "date": "2026-12-21",
+  "when": "Lun 21 déc · 19h30 & 21h30",
+  "venue": "Sunside, rue des Lombards",
+  "arr": "1er",
+  "price": "Gratuit (entrée libre, consommation obligatoire)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Le répertoire bossa et cool de Stan Getz, puis jam ouverte.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sunset-sunside.com/concert/hommage-a-stan-getz-avec-david-sauzay-jam-3/",
     "buy": true
    }
   ]
@@ -754,45 +665,117 @@ const events = [
   "flex": true
  },
  {
+  "cat": "glisse",
+  "title": "Patinoire gratuite sur le rooftop du Printemps Haussmann",
+  "date": null,
+  "when": "Jusqu'au 31 décembre",
+  "venue": "Printemps Haussmann (rooftop)",
+  "arr": "9e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Patinoire en plein ciel au-dessus des Grands Boulevards, pour la saison de Noël.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/332527-noel-2026-la-patinoire-gratuite-du-printemps-haussmann-va-bientot-rouvrir-sur-son-rooftop",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-31",
+  "flex": true
+ },
+ {
+  "cat": "branche",
+  "title": "Marché de Noël des Tuileries",
+  "date": null,
+  "when": "Jusqu'au 3 janvier · 11h–23h30",
+  "venue": "Jardin des Tuileries",
+  "arr": "1er",
+  "price": "Entrée gratuite (attractions payantes)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Marché de Noël au cœur du jardin, avec chalets gourmands et manèges.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/46357-tuileries-christmas-market-2026-dates-for-the-gourmet-fair",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-03",
+  "flex": true
+ },
+ {
   "cat": "standup",
   "title": "Madame Sarfati Comedy Club",
   "date": null,
-  "when": "Tous les jours · plusieurs séances par soir",
+  "when": "Du lundi au samedi · 2 à 4 séances par soir (dès 19h)",
   "venue": "Madame Sarfati",
   "arr": "1er",
-  "price": "dès 27 €",
+  "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Comedy club de stand-up en plein centre de Paris, avec plusieurs plateaux chaque soir.",
+  "why": "Comedy club imaginé par Fary : plateaux de stand-up chaque soir et carte à partager.",
   "links": [
    {
     "t": "Réserver",
-    "u": "https://madamesarfati.com",
+    "u": "https://billetterie-jmd.tickandlive.com/?idwl=70",
     "buy": true
+   },
+   {
+    "t": "Site officiel",
+    "u": "https://madamesarfati.com",
+    "buy": false
    }
   ],
   "flex": true
  },
  {
   "cat": "standup",
-  "title": "Jamel Comedy Club – La Troupe (jeu → dim)",
+  "title": "Matthieu Nina — « En bas de l'échelle »",
   "date": null,
-  "when": "Du jeudi au dimanche, plusieurs séances",
-  "venue": "Le Comedy Club, bd Bonne-Nouvelle",
-  "arr": "2e/9e",
+  "when": "Dimanches 17h15 · jusqu'au 27 décembre",
+  "venue": "Le Point Virgule",
+  "arr": "4e",
   "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Plateaux de stand-up de la troupe du Jamel Comedy Club, programmés en fin de semaine.",
+  "why": "One-man-show de stand-up programmé le dimanche dans la petite salle du Marais.",
   "links": [
    {
-    "t": "Réserver",
-    "u": "https://www.lecomedyclub.com/evenements",
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/320371-matthieu-nina-at-the-bottom-rung-of-the-ladder-at-le-point-virgule",
     "buy": true
    }
   ],
+  "end": "2026-12-27",
+  "flex": true
+ },
+ {
+  "cat": "standup",
+  "title": "Michael Hirsch — « Y'a de la joie »",
+  "date": null,
+  "when": "Mardis 21h · jusqu'au 31 décembre",
+  "venue": "Théâtre de l'Œuvre",
+  "arr": "9e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "One-man-show de stand-up programmé le mardi.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/334649-there-s-joy-as-michael-hirsch-returns-to-the-theatre-de-l-oeuvre",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-31",
   "flex": true
  },
  {
@@ -814,6 +797,7 @@ const events = [
     "buy": true
    }
   ],
+  "end": "2027-01-13",
   "flex": true
  },
  {
@@ -827,7 +811,7 @@ const events = [
   "fav": false,
   "free": true,
   "status": null,
-  "why": "Exposition photo gratuite sur l'adolescence, au bord de la Seine.",
+  "why": "Exposition photo gratuite sur l'adolescence, sur une péniche au bord de la Seine.",
   "links": [
    {
     "t": "Page officielle",
@@ -835,6 +819,7 @@ const events = [
     "buy": true
    }
   ],
+  "end": "2026-12-20",
   "flex": true
  },
  {
@@ -848,7 +833,7 @@ const events = [
   "fav": false,
   "free": true,
   "status": null,
-  "why": "Exposition photo gratuite en plein air autour du cabaret.",
+  "why": "Exposition photo gratuite en plein air autour de l'univers du cabaret.",
   "links": [
    {
     "t": "Infos",
@@ -856,27 +841,7 @@ const events = [
     "buy": true
    }
   ],
-  "flex": true
- },
- {
-  "cat": "photo",
-  "title": "Photo Days – parcours de galeries",
-  "date": null,
-  "when": "Du 2 au 30 novembre",
-  "venue": "Galeries de Paris et de la région",
-  "arr": "Multi-lieux",
-  "price": "Gratuit",
-  "fav": false,
-  "free": true,
-  "status": null,
-  "why": "Parcours gratuit d'expositions photo dans les galeries, en marge de la semaine de Paris Photo.",
-  "links": [
-   {
-    "t": "Site officiel",
-    "u": "https://photodays.paris/",
-    "buy": true
-   }
-  ],
+  "end": "2026-12-18",
   "flex": true
  },
  {
@@ -886,32 +851,38 @@ const events = [
   "when": "Jusqu'au 10 janvier 2027",
   "venue": "Jeu de Paume",
   "arr": "1er",
-  "price": "14 €",
+  "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Grande exposition consacrée à l'artiste canadien, entre photographie mise en scène et installations vidéo.",
+  "why": "Grande exposition de l'artiste canadien, entre photographie mise en scène et installations vidéo.",
   "links": [
    {
-    "t": "Page de l'expo & billets",
-    "u": "https://jeudepaume.org/evenement/stan-douglas/",
+    "t": "Billets",
+    "u": "https://billetterie.jeudepaume.org/detail-activite/detail-activite/expo-stan-douglas",
     "buy": true
+   },
+   {
+    "t": "Page de l'expo",
+    "u": "https://jeudepaume.org/evenement/stan-douglas/",
+    "buy": false
    }
   ],
+  "end": "2027-01-10",
   "flex": true
  },
  {
   "cat": "photo",
-  "title": "Susan Meiselas, Nicaragua · Martine Franck, images, presse et luttes féministes",
+  "title": "Susan Meiselas, Nicaragua · Martine Franck",
   "date": null,
   "when": "Jusqu'au 7 mars 2027",
   "venue": "Fondation Henri Cartier-Bresson",
   "arr": "3e",
   "price": "10 € (réduit 6 €)",
-  "fav": true,
+  "fav": false,
   "free": false,
   "status": null,
-  "why": "Double exposition à la fondation du Marais : le travail documentaire de Susan Meiselas au Nicaragua et les images de presse et de luttes féministes de Martine Franck.",
+  "why": "Double exposition : le travail documentaire de Susan Meiselas au Nicaragua et les images de presse et de luttes féministes de Martine Franck.",
   "links": [
    {
     "t": "Expo Meiselas",
@@ -924,6 +895,7 @@ const events = [
     "buy": false
    }
   ],
+  "end": "2027-03-07",
   "flex": true
  },
  {
@@ -933,7 +905,7 @@ const events = [
   "when": "Jusqu'au 17 janvier 2027",
   "venue": "Maison Européenne de la Photographie",
   "arr": "4e",
-  "price": "14 € en ligne (13 € sur place)",
+  "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": null,
@@ -945,27 +917,73 @@ const events = [
     "buy": true
    }
   ],
+  "end": "2027-01-17",
   "flex": true
  },
  {
   "cat": "photo",
-  "title": "100 ans d'histoire de la photographie – collections de la BnF (1839-1939)",
+  "title": "Louvre Photo",
   "date": null,
-  "when": "Jusqu'au 19 novembre",
-  "venue": "Gare de Lyon",
-  "arr": "12e",
+  "when": "Jusqu'au 3 mai 2027",
+  "venue": "Musée du Louvre",
+  "arr": "1er",
+  "price": "inclus dans le billet du musée",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Exposition consacrée à la façon dont le musée inspire les photographes.",
+  "links": [
+   {
+    "t": "Page officielle",
+    "u": "https://www.louvre.fr/expositions-et-evenements/expositions/louvre-photo",
+    "buy": true
+   }
+  ],
+  "end": "2027-05-03",
+  "flex": true
+ },
+ {
+  "cat": "expo",
+  "title": "Prune Nourry — « Visionaries »",
+  "date": null,
+  "when": "Jusqu'au 24 janvier 2027",
+  "venue": "Petit Palais",
+  "arr": "8e",
   "price": "Gratuit",
   "fav": false,
   "free": true,
   "status": null,
-  "why": "Exposition en accès libre dans la gare, issue des collections de la BnF, pour le bicentenaire de la photographie.",
+  "why": "Exposition gratuite consacrée à dix-huit sculptrices oubliées.",
   "links": [
    {
     "t": "Infos",
-    "u": "https://www.bnf.fr/fr/agenda/100-ans-dhistoire-de-la-photographie-dans-les-collections-de-la-bnf-1839-1939",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/347637-prune-nourry-exhibition-at-the-petit-palais-visionaries-18-forgotten-women-sculptors-reveal-themselves",
     "buy": true
    }
   ],
+  "end": "2027-01-24",
+  "flex": true
+ },
+ {
+  "cat": "expo",
+  "title": "Mimi Cracra, rétrospective d'Agnès Rosenstiehl",
+  "date": null,
+  "when": "Jusqu'au 25 janvier 2027",
+  "venue": "BnF François-Mitterrand",
+  "arr": "13e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Rétrospective consacrée à la créatrice de Mimi Cracra, figure de l'illustration jeunesse.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/354903-the-creator-of-mimi-cracra-is-honored-in-an-exhibition-at-the-bnf-francois-mitterrand",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-25",
   "flex": true
  },
  {
@@ -979,7 +997,7 @@ const events = [
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Création immersive à 360° consacrée aux récifs et aux abysses, dans l'ancienne fonderie reconvertie en centre d'art numérique.",
+  "why": "Création immersive à 360° consacrée aux récifs et aux abysses, dans une ancienne fonderie.",
   "links": [
    {
     "t": "Réserver",
@@ -1008,6 +1026,28 @@ const events = [
     "buy": true
    }
   ],
+  "end": "2026-12-17",
+  "flex": true
+ },
+ {
+  "cat": "food",
+  "title": "Ikasso — la brasserie ouest-africaine de Mory Sacko",
+  "date": null,
+  "when": "Nouvelle ouverture",
+  "venue": "Paris 14e",
+  "arr": "14e",
+  "price": "à la carte",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Nouvelle brasserie du chef étoilé Mory Sacko, autour des cuisines d'Afrique de l'Ouest.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/358464-ikasso-mory-sacko-s-new-west-african-brasserie-in-paris-s-14th-arrondissement",
+    "buy": true
+   }
+  ],
   "flex": true
  },
  {
@@ -1018,10 +1058,10 @@ const events = [
   "venue": "128 rue du Chemin Vert",
   "arr": "11e",
   "price": "à la carte",
-  "fav": true,
+  "fav": false,
   "free": false,
   "status": null,
-  "why": "Nouveau bistrot du chef Sahin Erdal : cuisine française nourrie d'influences turques, vins et cocktails.",
+  "why": "Bistrot du chef Sahin Erdal : cuisine française nourrie d'influences turques, vins et cocktails.",
   "links": [
    {
     "t": "Présentation",
@@ -1042,7 +1082,7 @@ const events = [
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Ancienne adresse reconvertie en bistrot grec par Basile Eidel, produits français et cuisine grecque revisitée.",
+  "why": "Bistrot grec de Basile Eidel : produits français et cuisine grecque revisitée.",
   "links": [
    {
     "t": "Présentation",
@@ -1054,20 +1094,20 @@ const events = [
  },
  {
   "cat": "food",
-  "title": "La Mijoterie – plats mijotés servis en cocotte",
+  "title": "Kintsugi Beer – brewpub japonais au bord du canal",
   "date": null,
-  "when": "Nouvelle ouverture",
-  "venue": "Paris 12e",
-  "arr": "12e",
+  "when": "Ouvert depuis septembre 2026",
+  "venue": "Canal Saint-Martin",
+  "arr": "10e",
   "price": "à la carte",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Le chef Augustin Garnier sert des plats longuement mijotés directement dans leur cocotte.",
+  "why": "Bières brassées sur place et gyozas au bord du canal.",
   "links": [
    {
     "t": "Présentation",
-    "u": "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/349972-la-mijoterie-des-plats-mijotes-servis-directement-en-cocotte-dans-le-12e-arrondissement",
+    "u": "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/349966-kintsugi-beer-un-brewpub-japonais-avec-bieres-brassees-sur-place-et-gyozas-au-bord-du-canal",
     "buy": true
    }
   ],
@@ -1096,27 +1136,6 @@ const events = [
  },
  {
   "cat": "food",
-  "title": "Kintsugi Beer – brewpub japonais au bord du canal",
-  "date": null,
-  "when": "Ouvert depuis septembre 2026",
-  "venue": "Canal Saint-Martin",
-  "arr": "10e",
-  "price": "à la carte",
-  "fav": false,
-  "free": false,
-  "status": null,
-  "why": "Brasserie japonaise avec bières brassées sur place et gyozas, installée au bord du canal.",
-  "links": [
-   {
-    "t": "Présentation",
-    "u": "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/349966-kintsugi-beer-un-brewpub-japonais-avec-bieres-brassees-sur-place-et-gyozas-au-bord-du-canal",
-    "buy": true
-   }
-  ],
-  "flex": true
- },
- {
-  "cat": "food",
   "title": "Halle aux Oliviers – bar-restaurant et concerts acoustiques",
   "date": null,
   "when": "Concerts du mercredi au samedi, jazz-brunch le dimanche",
@@ -1126,7 +1145,7 @@ const events = [
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Bar-restaurant de La Bellevilloise avec programmation d'artistes en acoustique presque tous les soirs et jazz-brunch dominical.",
+  "why": "Bar-restaurant sous les oliviers avec artistes en acoustique presque tous les soirs et jazz-brunch dominical.",
   "links": [
    {
     "t": "Réserver une table",
@@ -1145,19 +1164,50 @@ const events = [
   "cat": "ceram",
   "title": "Initiation au tournage et décor en duo",
   "date": null,
-  "when": "Sur réservation · 2 séances de 2 h · jusqu'à 2 personnes",
-  "venue": "7 rue du Capitaine Ferber",
+  "when": "Sur réservation · 2 séances de 2 h · 2 personnes",
+  "venue": "7 rue du Capitaine Ferber (métro Porte de Bagnolet)",
   "arr": "20e",
-  "price": "160 € par personne",
+  "price": "280 € le duo",
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Atelier de céramique pour deux : tournage puis décor des pièces, à partir de 15 ans ; annulation gratuite jusqu'à 48 h avant.",
+  "why": "Atelier de céramique à deux : tournage puis décor des pièces, récupérées quelques semaines plus tard ; annulation gratuite jusqu'à 48 h avant.",
   "links": [
    {
     "t": "Réserver",
-    "u": "https://www.funbooker.com/fr/annonce/initiation-au-tournage-en-ceramique-et-decor-en-duo-a-paris-20eme/voir",
+    "u": "https://www.funbooker.com/fr/checkout/booking/new/initiation-au-tournage-en-ceramique-et-decor-en-duo-a-paris-20eme",
     "buy": true
+   },
+   {
+    "t": "Fiche atelier",
+    "u": "https://www.funbooker.com/fr/annonce/initiation-au-tournage-en-ceramique-et-decor-en-duo-a-paris-20eme/voir",
+    "buy": false
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "aqua",
+  "title": "Atelier aquarelle & cocktail",
+  "date": null,
+  "when": "Sur réservation · 2 h",
+  "venue": "Hacienda Malinche, 31 rue Saint-Sauveur",
+  "arr": "2e",
+  "price": "65 € par personne",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Initiation de deux heures à l'aquarelle, cocktail compris, ouverte aux débutants.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://www.funbooker.com/fr/checkout/booking/new/atelier-aquarelle-cocktail-a-paris-2eme",
+    "buy": true
+   },
+   {
+    "t": "Fiche atelier",
+    "u": "https://www.funbooker.com/fr/annonce/atelier-aquarelle-cocktail-a-paris-2eme/voir",
+    "buy": false
    }
   ],
   "flex": true
@@ -1173,197 +1223,944 @@ const events = [
   "fav": false,
   "free": false,
   "status": null,
-  "why": "Deux heures pour transformer un vêtement de sa garde-robe (rubans, boutons, patchs) ; dès 13 ans, annulation gratuite jusqu'à 10 jours avant.",
+  "why": "Deux heures pour transformer un vêtement (rubans, boutons, patchs) ; annulation gratuite jusqu'à 10 jours avant.",
   "links": [
    {
     "t": "Réserver",
-    "u": "https://www.funbooker.com/fr/annonce/atelier-upcycling-a-paris-11eme/voir",
+    "u": "https://www.funbooker.com/fr/checkout/booking/new/atelier-upcycling-a-paris-11eme",
     "buy": true
+   },
+   {
+    "t": "Fiche atelier",
+    "u": "https://www.funbooker.com/fr/annonce/atelier-upcycling-a-paris-11eme/voir",
+    "buy": false
    }
   ],
   "flex": true
  },
  {
   "cat": "concert",
-  "title": "Jungle",
-  "date": "2026-10-30",
-  "when": "Ven 30 oct 2026",
-  "venue": "Accor Arena",
-  "arr": "12e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": "🔵 Annoncé",
-  "why": "Le groupe britannique de soul et disco-funk en concert à Bercy.",
-  "links": [
-   {
-    "t": "Infos & billets",
-    "u": "https://75.agendaculturel.fr/concert/jungle.html",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "concert",
-  "title": "Fontaines D.C.",
-  "date": "2026-11-13",
-  "when": "Ven 13 nov 2026",
-  "venue": "Accor Arena (Bercy)",
-  "arr": "12e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": "🔵 Annoncé",
-  "why": "Le groupe de rock irlandais en concert à Bercy.",
-  "links": [
-   {
-    "t": "Infos & billets",
-    "u": "https://75.agendaculturel.fr/concert/fontaines-d-c.html",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "concert",
-  "title": "Interpol & Bloc Party",
-  "date": "2026-11-16",
-  "when": "Lun 16 nov 2026",
-  "venue": "Zénith de Paris – La Villette",
-  "arr": "19e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": "🔵 Annoncé",
-  "why": "Double plateau de deux figures du rock indie des années 2000.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/scenes/concert-musique/articles/336077-interpol-bloc-party-concert-paris-zenith",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "concert",
-  "title": "Kneecap (FENIAN Tour)",
-  "date": "2026-11-20",
-  "when": "Ven 20 nov 2026",
-  "venue": "Zénith de Paris – La Villette",
-  "arr": "19e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": "🔵 Annoncé",
-  "why": "Le trio irlandais de hip-hop en langue irlandaise en tournée.",
-  "links": [
-   {
-    "t": "Infos & billets",
-    "u": "https://75.agendaculturel.fr/concert/kneecap-fenian-tour.html",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "concert",
-  "title": "Placebo – tournée des 30 ans",
-  "date": "2026-11-25",
-  "when": "Mer 25 nov 2026",
-  "venue": "Accor Arena (Bercy)",
-  "arr": "12e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": "🔵 Annoncé",
-  "why": "Le groupe de rock alternatif fête trente ans de carrière.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/scenes/concert-musique/articles/342714-placebo-en-concert-a-paris-bercy-en-novembre-2026-pour-feter-ses-30-ans-de-carriere",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "concert",
-  "title": "Fatoumata Diawara",
-  "date": "2026-11-25",
-  "when": "Mer 25 nov 2026",
-  "venue": "L'Olympia",
-  "arr": "9e",
-  "price": "voir billetterie",
-  "fav": false,
-  "free": false,
-  "status": "🔵 Annoncé",
-  "why": "La chanteuse et guitariste malienne, entre tradition wassoulou, funk et pop.",
-  "links": [
-   {
-    "t": "Infos",
-    "u": "https://www.sortiraparis.com/scenes/concert-musique/articles/337233-fatoumata-diawara-concert-olympia-paris",
-    "buy": true
-   }
-  ]
- },
- {
-  "cat": "concert",
-  "title": "Gang of Youths",
-  "date": "2026-11-28",
-  "when": "Sam 28 nov 2026",
+  "title": "Oscar Jerome",
+  "date": "2027-03-02",
+  "when": "Mar 2 mars 2027",
   "venue": "La Bellevilloise",
   "arr": "20e",
+  "price": "dès 22 € (24 € sur place)",
+  "fav": false,
+  "free": false,
+  "status": "🟢 En vente",
+  "why": "Le guitariste et chanteur de la scène jazz-soul londonienne.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/oscar-jerome-la-bellevilloise",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/oscar-jerome/",
+    "buy": false
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Magic System — 30 ans",
+  "date": "2027-03-21",
+  "when": "Dim 21 mars 2027",
+  "venue": "Accor Arena (Bercy)",
+  "arr": "12e",
   "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": "🔵 Annoncé",
-  "why": "Le groupe australien de rock indie en concert à La Bellevilloise.",
+  "why": "Le groupe ivoirien de zouglou fête trente ans de tubes.",
   "links": [
    {
-    "t": "Infos & billets",
-    "u": "https://www.labellevilloise.com/evenement/gang-of-youths/",
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/344074-magic-system-set-for-a-paris-bercy-concert-in-march-2027-to-mark-30-years-in-the-business",
     "buy": true
    }
   ]
  },
  {
   "cat": "concert",
-  "title": "Horace Andy & The Dub Asante Band",
-  "date": "2026-12-03",
-  "when": "Jeu 3 déc 2026 · 19h30",
-  "venue": "Cabaret Sauvage",
-  "arr": "19e",
+  "title": "Angélique Kidjo & Youssou N'Dour",
+  "date": "2027-03-24",
+  "when": "Mer 24 mars 2027",
+  "venue": "Le Grand Rex",
+  "arr": "2e",
   "price": "voir billetterie",
   "fav": false,
   "free": false,
   "status": "🔵 Annoncé",
-  "why": "La voix falsetto du reggae jamaïcain, connue pour ses collaborations avec Massive Attack, accompagnée d'un groupe de dub.",
+  "why": "Concert commun de la chanteuse béninoise et de la star sénégalaise.",
   "links": [
    {
-    "t": "Infos & billets",
-    "u": "https://75.agendaculturel.fr/concert/horace-andy-and-the-dub-asante-band-ft-matic-horns.html",
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/351630-angelique-kidjo-and-youssou-n-dour-in-concert-at-the-grand-rex-in-paris-in-march-2027",
     "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Moses Boyd",
+  "date": "2027-03-25",
+  "when": "Jeu 25 mars 2027",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "dès 24,93 € (prévente)",
+  "fav": false,
+  "free": false,
+  "status": "🟢 En vente",
+  "why": "Le batteur et producteur londonien, entre jazz, afrobeat et électronique.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://dice.fm/event/mxym39-moses-boyd-25th-mar-la-bellevilloise-paris-tickets?lng=fr",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/moses-boyd/",
+    "buy": false
    }
   ]
  },
  {
   "cat": "concert",
   "title": "Bonobo – Distance In Static (live)",
-  "date": "2027-03-26",
-  "when": "Ven 26 mars 2027",
+  "date": "2027-03-27",
+  "when": "Sam 27 mars 2027 · 20h",
   "venue": "Salle Pleyel",
   "arr": "8e",
   "price": "voir billetterie",
   "fav": false,
   "free": false,
-  "status": "🔵 Annoncé",
-  "why": "Le producteur britannique de downtempo et d'electronica présente son live autour de l'album Distance In Static.",
+  "status": "🟡 Indisponible (places pouvant se libérer)",
+  "why": "Le producteur britannique de downtempo et d'electronica présente son live Distance In Static ; billetterie momentanément indisponible, des places peuvent se libérer.",
   "links": [
    {
     "t": "Billets (Fnac)",
     "u": "https://www.fnacspectacles.com/event/bonobo-distance-in-static-live-salle-pleyel-paris-08-22135417/",
     "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Sofiane Pamart — Stade de France",
+  "date": "2027-04-17",
+  "when": "Sam 17 avr 2027",
+  "venue": "Stade de France",
+  "arr": "Saint-Denis (93)",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": "🔵 Annoncé",
+  "why": "Le pianiste néoclassique en tête d'affiche au Stade de France, une première pour un pianiste.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/337769-sofiane-pamart-concert-stade-de-france",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Jorja Smith",
+  "date": "2027-05-27",
+  "when": "Jeu 27 mai 2027",
+  "venue": "Accor Arena (Bercy)",
+  "arr": "12e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": "🟢 En vente",
+  "why": "La chanteuse britannique de R&B et soul en grande salle.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://www.accorarena.com/fr/programmation/jorja-smith--dbb43",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Mosimann",
+  "date": "2027-10-16",
+  "when": "Sam 16 oct 2027",
+  "venue": "Accor Arena (Bercy)",
+  "arr": "12e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": "🔵 Annoncé",
+  "why": "Le DJ et producteur électro français en tête d'affiche à Bercy.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/344096-mosimann-to-perform-in-concert-at-paris-bercy-in-october-2027",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "standup",
+  "title": "La DebJam — scène nouveaux talents",
+  "date": "2026-12-01",
+  "when": "Mar 1er déc · 19h30",
+  "venue": "Le Comedy Club, 42 bd Bonne-Nouvelle",
+  "arr": "10e",
+  "price": "voir billetterie (tarif duo)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Plateau de jeunes humoristes en rodage sur la scène du Jamel Comedy Club, chaque mardi soir.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://lecomedyclub.com/evenements/la-debjam-150322-2/2026-12-01/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "standup",
+  "title": "La Random Family au Jamel Comedy Club",
+  "date": "2026-12-02",
+  "when": "Mer 2 déc · 20h",
+  "venue": "Le Comedy Club, 42 bd Bonne-Nouvelle",
+  "arr": "10e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée de stand-up collective en milieu de semaine, plusieurs humoristes au micro.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://lecomedyclub.com/evenements/random-family-jcc-2/2026-12-02/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "branche",
+  "title": "La Ch!Ck : Ch!Ck Music Only 2010",
+  "date": "2026-12-03",
+  "when": "Jeu 3 déc · dès 23h30",
+  "venue": "Badaboum, 2 bis rue des Taillandiers",
+  "arr": "11e",
+  "price": "5 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée club consacrée aux tubes des années 2010, à petit prix, près de Bastille.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/lachick-chick-music-only-badaboum-paris-031226",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "standup",
+  "title": "La Troupe du Jamel Comedy Club",
+  "date": "2026-12-03",
+  "when": "Jeu 3 → dim 6 déc · jusqu'à 4 séances le samedi",
+  "venue": "Le Comedy Club, 42 bd Bonne-Nouvelle",
+  "arr": "10e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Les humoristes de la troupe du Jamel Comedy Club en plateau, avec séances à 16h, 18h, 20h et 22h le samedi.",
+  "links": [
+   {
+    "t": "Réserver (sam 5, 20h)",
+    "u": "https://lecomedyclub.com/evenements/la-troupe-du-jamel-comedy-club-2026-weekend/2026-12-05/2/",
+    "buy": true
+   },
+   {
+    "t": "Jeu 3, 20h",
+    "u": "https://lecomedyclub.com/evenements/la-troupe-du-jamel-comedy-club-saison-2026/2026-12-03/",
+    "buy": false
+   }
+  ],
+  "end": "2026-12-06"
+ },
+ {
+  "cat": "expo",
+  "title": "Nocturne gratuite au Louvre",
+  "date": "2026-12-04",
+  "when": "Ven 4 déc · 18h–21h",
+  "venue": "Musée du Louvre",
+  "arr": "1er",
+  "price": "Gratuit (réservation recommandée)",
+  "fav": true,
+  "free": true,
+  "status": null,
+  "why": "Ouverture du soir gratuite des collections et des expositions du musée, le premier vendredi du mois.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://ticket.louvre.fr/nocturne-gratuite",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "disco",
+  "title": "Your Local House Club",
+  "date": "2026-12-04",
+  "when": "Ven 4 & sam 5 déc · dès 23h30 (aussi 11, 12, 18, 19 et 26 déc)",
+  "venue": "Badaboum, 2 bis rue des Taillandiers",
+  "arr": "11e",
+  "price": "13 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Rendez-vous house hebdomadaire du club de Bastille, chaque vendredi et samedi de décembre.",
+  "links": [
+   {
+    "t": "Billets (ven 4)",
+    "u": "https://shotgun.live/fr/events/your-local-house-club-badaboum-paris-041226",
+    "buy": true
+   },
+   {
+    "t": "Sam 5",
+    "u": "https://shotgun.live/fr/events/your-local-house-club-badaboum-paris-051226",
+    "buy": false
+   },
+   {
+    "t": "Ven 11",
+    "u": "https://shotgun.live/fr/events/your-local-house-club-badaboum-paris-111226",
+    "buy": false
+   }
+  ],
+  "end": "2026-12-05"
+ },
+ {
+  "cat": "world",
+  "title": "Una Fiesta Latina",
+  "date": "2026-12-04",
+  "when": "Ven 4 déc · 23h–6h",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "11 € à 15 € (gratuit pour les 200 premières entrées avant minuit)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Nuit reggaeton, salsa et tubes latinos sur la grande piste du Forum.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/events/una-fiesta-latina-04-12-2026",
+    "buy": true
    },
    {
     "t": "Infos",
-    "u": "https://75.agendaculturel.fr/concert/bonobo-distance-in-static-live.html",
+    "u": "https://www.labellevilloise.com/evenement/una-fiesta-latina-8/",
+    "buy": false
+   }
+  ]
+ },
+ {
+  "cat": "standup",
+  "title": "Thomas Marty — nouveau spectacle",
+  "date": "2026-12-04",
+  "when": "Ven 4 & sam 5 déc · 20h",
+  "venue": "Les Folies Bergère, 32 rue Richer",
+  "arr": "9e",
+  "price": "dès 20 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "L'humoriste, révélé sur les scènes de stand-up et à la radio, rode son nouveau spectacle pour deux soirs.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://www.foliesbergere.com/fr/Thomas-Marty-A-Paris-4-Au-5-Decembre-2026-Billetterie-Paris",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-05"
+ },
+ {
+  "cat": "expo",
+  "title": "Nocturne gratuite à la Bourse de Commerce",
+  "date": "2026-12-05",
+  "when": "Sam 5 déc · en soirée",
+  "venue": "Bourse de Commerce – Pinault Collection",
+  "arr": "1er",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Ouverture du soir gratuite des expositions d'art contemporain de la collection Pinault.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/254703-free-late-night-opening-at-the-bourse-de-commerce-find-out-when-the-museum-s-next-evening-event-takes-place",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "food",
+  "title": "Fumo — pop-up de glaces salées et bouillons fermentés",
+  "date": "2026-12-06",
+  "when": "Du 6 déc au 16 janv",
+  "venue": "Le Marais",
+  "arr": "3e/4e",
+  "price": "à la carte",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Retour d'hiver d'un pop-up culinaire singulier : glaces salées et bouillons fermentés.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/food-events/articles/344515-fumo-the-return-of-the-intriguing-pop-up-serving-salty-ice-creams-and-fermented-broths",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-16"
+ },
+ {
+  "cat": "standup",
+  "title": "Turbulences Belges — gala avec Alex Vizorek",
+  "date": "2026-12-09",
+  "when": "Mer 9 déc · 19h (festival jusqu'au 17 déc)",
+  "venue": "Centre Wallonie-Bruxelles, 46 rue Quincampoix",
+  "arr": "4e",
+  "price": "10 € (réduit 8 €)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Gala d'ouverture du festival d'humour belge, avec six humoristes autour d'Alex Vizorek.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://cwb.fr/agenda/turbulences-belges-2eme-edition",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "food",
+  "title": "Feel Good Bigoud — pop-up breton de Noël",
+  "date": "2026-12-10",
+  "when": "Du jeu 10 au mer 16 déc · 11h–20h30 (fermé lun 14)",
+  "venue": "La Petite Semaine, 25 rue Chanzy",
+  "arr": "11e",
+  "price": "Entrée libre",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Boutique éphémère de produits bretons et d'artisans pour les fêtes, près de Faidherbe-Chaligny.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/food-events/articles/359325-feel-good-bigoud-a-pop-up-shop-selling-breton-products-opens-in-paris-for-christmas-2026",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-16"
+ },
+ {
+  "cat": "electro",
+  "title": "Skryptöm : Estella Boersma, Electric Rescue",
+  "date": "2026-12-11",
+  "when": "Ven 11 déc · dès 23h59",
+  "venue": "Rex Club, 5 bd Poissonnière",
+  "arr": "2e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Nuit techno du label Skryptöm, avec un DJ set hybride d'Estella Boersma et le Français Electric Rescue.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://ra.co/events/2581311",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "electro",
+  "title": "Floating : Two Shell, Polo Jaffa, Povoa, RIRIA",
+  "date": "2026-12-12",
+  "when": "Sam 12 déc · dès 23h59",
+  "venue": "Rex Club, 5 bd Poissonnière",
+  "arr": "2e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Plateau électronique pointu autour du duo britannique Two Shell, dans le club historique des Grands Boulevards.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://ra.co/events/2570543",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "disco",
+  "title": "La Mona — Shy One, DJ Steaw, Nick V + dance class",
+  "date": "2026-12-12",
+  "when": "Sam 12 déc · 22h–6h",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "dès 8 € (19 € sur place)",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée house, garage et sons afro-diasporiques, précédée d'un cours de danse.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/events/la-mona-12-12-26",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/la-mona-shy-one-dj-steaw-nick-v-dance-class/",
+    "buy": false
+   }
+  ]
+ },
+ {
+  "cat": "electro",
+  "title": "Rex Club presents : Helena Hauff, The Hacker",
+  "date": "2026-12-18",
+  "when": "Ven 18 déc · dès 23h59",
+  "venue": "Rex Club, 5 bd Poissonnière",
+  "arr": "2e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Electro et techno brute avec la DJ de Hambourg et la figure de la scène lyonnaise The Hacker.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://ra.co/events/2587043",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "ceram",
+  "title": "Céramiques pour la Palestine — vente solidaire",
+  "date": "2026-12-19",
+  "when": "Sam 19 déc · 12h–19h",
+  "venue": "La Bellevilloise, Le Loft",
+  "arr": "20e",
+  "price": "Entrée libre (pièces de 10 à 300 €)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Vente de céramiques réalisées par des céramistes au profit d'une cause solidaire.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/ceramiques-pour-la-palestine/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "world",
+  "title": "Boubacar Kafando — Halle aux Oliviers",
+  "date": "2026-12-26",
+  "when": "Sam 26 déc · 20h–22h",
+  "venue": "La Bellevilloise, Halle aux Oliviers",
+  "arr": "20e",
+  "price": "Gratuit (réservation conseillée, +2 € par couvert)",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Concert acoustique du musicien burkinabè dans le bar-restaurant sous les oliviers.",
+  "links": [
+   {
+    "t": "Réserver une table",
+    "u": "https://bookings.zenchef.com/results?rid=349712&pid=1001",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/boubacar-kafando/",
+    "buy": false
+   }
+  ]
+ },
+ {
+  "cat": "electro",
+  "title": "ONE MORE : Paul Cut all night long (réveillon)",
+  "date": "2026-12-31",
+  "when": "Jeu 31 déc · 23h–7h",
+  "venue": "Rex Club, 5 bd Poissonnière",
+  "arr": "2e",
+  "price": "25 € / 35 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Réveillon au Rex avec un set de toute la nuit du DJ français Paul Cut.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://ra.co/events/2585959",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "branche",
+  "title": "La Ch!Ck NYE : Bonnes Années 2000's",
+  "date": "2026-12-31",
+  "when": "Jeu 31 déc · dès 22h",
+  "venue": "Badaboum, 2 bis rue des Taillandiers",
+  "arr": "11e",
+  "price": "8 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Réveillon festif et abordable autour des tubes des années 2000.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/fr/events/la-chick-nye-bonnes-annees-2000-s-badaboum-paris",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "expo",
+  "title": "Georges Rousse — « Lacis »",
+  "date": "2027-01-09",
+  "when": "Du 9 janv au 21 févr",
+  "venue": "Le Bon Marché Rive Gauche",
+  "arr": "7e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Installation immersive gratuite de l'artiste des anamorphoses, qui bouscule les perspectives du grand magasin.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/356467-lacis-georges-rousse-shakes-up-perspectives-at-le-bon-marche-with-a-free-immersive-exhibition",
+    "buy": true
+   }
+  ],
+  "end": "2027-02-21"
+ },
+ {
+  "cat": "disco",
+  "title": "Free Your Funk : François K & Dimitri from Paris all night long",
+  "date": "2027-01-16",
+  "when": "Sam 16 janv · 23h–5h30",
+  "venue": "La Bellevilloise",
+  "arr": "20e",
+  "price": "dès 19 € (25 € sur place avant 2h)",
+  "fav": true,
+  "free": false,
+  "status": null,
+  "why": "Deux légendes du disco et de la house new-yorkaise et parisienne réunies pour une nuit entière.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://shotgun.live/events/free-your-funk-francois-k-dimitri-from-paris-all-night",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.labellevilloise.com/evenement/free-your-funk-francois-k-dimitri-from-paris-all-night-long/",
+    "buy": false
+   }
+  ]
+ },
+ {
+  "cat": "standup",
+  "title": "Julien Santini — « Tournée »",
+  "date": "2027-01-21",
+  "when": "Jeu 21 & ven 22 janv",
+  "venue": "Les Folies Bergère, 32 rue Richer",
+  "arr": "9e",
+  "price": "dès 20 €",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Le stand-up pince-sans-rire de Julien Santini, en grande salle pour deux soirs.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://www.billetreduc.com/spectacle/santini-298620",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-22"
+ },
+ {
+  "cat": "expo",
+  "title": "Deux artistes et le Crazy Horse",
+  "date": null,
+  "when": "Jusqu'au 24 décembre",
+  "venue": "Galerie My Wei, 47 rue Quincampoix",
+  "arr": "4e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Exposition gratuite où deux artistes revisitent l'univers du célèbre cabaret.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/357588-two-artists-immortalize-the-crazy-horse-in-a-free-exhibition-in-the-marais",
+    "buy": true
+   }
+  ],
+  "end": "2026-12-24",
+  "flex": true
+ },
+ {
+  "cat": "ceram",
+  "title": "Primavera — « Le Carnaval des animaux »",
+  "date": null,
+  "when": "Jusqu'au 8 janvier 2027",
+  "venue": "Maison de Commerce, 2 rue de Luynes",
+  "arr": "7e",
+  "price": "Gratuit",
+  "fav": false,
+  "free": true,
+  "status": null,
+  "why": "Exposition gratuite de sculptures en céramique Art déco de l'atelier Primavera.",
+  "links": [
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/358408-primavera-s-carnival-of-the-animals-an-original-art-deco-ceramics-exhibition-in-paris",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-08",
+  "flex": true
+ },
+ {
+  "cat": "branche",
+  "title": "Odyssée lumineuse au Parc Floral",
+  "date": null,
+  "when": "Jusqu'au 24 janvier 2027 · en soirée",
+  "venue": "Parc Floral, bois de Vincennes",
+  "arr": "12e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Parcours nocturne de 1 200 lanternes et de fontaines illuminées dans le bois de Vincennes.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/281372-the-luminous-odyssey-2026-at-parc-floral-a-1-200-lantern-trail-featuring-illuminated-fountains",
+    "buy": true
+   }
+  ],
+  "end": "2027-01-24",
+  "flex": true
+ },
+ {
+  "cat": "food",
+  "title": "Polka. — bistronomie du chef Martin Boland",
+  "date": null,
+  "when": "Nouvelle adresse",
+  "venue": "Quartier République",
+  "arr": "10e",
+  "price": "à la carte",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Premier restaurant très remarqué du jeune chef Martin Boland, côté République.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/356842-polka-chef-martin-boland-s-first-very-promising-restaurant-in-republique",
+    "buy": true
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "food",
+  "title": "Le 6 — restaurant et boulangerie de Benoît Castel",
+  "date": null,
+  "when": "Nouvelle adresse",
+  "venue": "Paris 11e",
+  "arr": "11e",
+  "price": "à la carte",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Premier restaurant du pâtissier Benoît Castel, entre boulangerie, café et table.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/357442-benoit-castel-the-world-s-best-pastry-chef-in-2026-opens-his-first-restaurant-in-paris",
+    "buy": true
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "food",
+  "title": "Kolam — cuisine sri-lankaise",
+  "date": null,
+  "when": "Nouvelle salle",
+  "venue": "Paris 10e",
+  "arr": "10e",
+  "price": "à la carte",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Cuisine sri-lankaise généreuse et parfumée, dans une nouvelle salle du 10e.",
+  "links": [
+   {
+    "t": "Présentation",
+    "u": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/358670-kolam-generous-and-fragrant-sri-lankan-cuisine-in-the-10th-arrondissement",
+    "buy": true
+   }
+  ],
+  "flex": true
+ },
+ {
+  "cat": "standup",
+  "title": "Gabrielle Giraud — « Au naturel »",
+  "date": "2027-01-07",
+  "when": "Les jeudis à 21h, du 7 janv au 25 mars",
+  "venue": "Théâtre de Dix Heures, bd de Clichy",
+  "arr": "18e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Seule-en-scène d'humour de Gabrielle Giraud, programmé chaque jeudi soir à Pigalle.",
+  "links": [
+   {
+    "t": "Infos & réservation",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/shows/articles/353696-gabrielle-giraud-in-the-raw-at-the-theatre-de-dix-heures-in-paris",
+    "buy": true
+   }
+  ],
+  "end": "2027-03-25"
+ },
+ {
+  "cat": "jazz",
+  "title": "Django Celebration — réveillon jazz manouche",
+  "date": "2026-12-31",
+  "when": "Jeu 31 déc · 20h–22h30",
+  "venue": "Sunset, rue des Lombards",
+  "arr": "1er",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": null,
+  "why": "Soirée de la Saint-Sylvestre en hommage à Django Reinhardt et Stéphane Grappelli.",
+  "links": [
+   {
+    "t": "Réserver",
+    "u": "https://www.sunset-sunside.com/concert/django-celebration-fete-django-reinhardt-stephane-grappelli/",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Ludovico Einaudi — solo piano",
+  "date": "2027-01-14",
+  "when": "Jeu 14 janv 2027",
+  "venue": "Grand Palais, Nef",
+  "arr": "8e",
+  "price": "dès 59 €",
+  "fav": false,
+  "free": false,
+  "status": "🟢 En vente",
+  "why": "Le pianiste et compositeur italien en solo sous la verrière du Grand Palais.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/353588-ludovico-einaudi-will-perform-in-concert-at-the-grand-palais-in-january-2027-as-part-of-his-solo-piano-tour",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Acid Arab — Zénith",
+  "date": "2027-01-30",
+  "when": "Sam 30 janv 2027",
+  "venue": "Zénith Paris – La Villette",
+  "arr": "19e",
+  "price": "45 €",
+  "fav": false,
+  "free": false,
+  "status": "🔵 Annoncé",
+  "why": "Le collectif électro aux sonorités orientales passe au Zénith pour un grand show.",
+  "links": [
+   {
+    "t": "Infos & billets",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/353596-acid-arab-at-the-zenith-in-paris-a-major-electro-show-with-oriental-inspired-sounds-in-2027",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Jamiroquai",
+  "date": "2027-07-09",
+  "when": "Ven 9 & sam 10 juil 2027",
+  "venue": "Accor Arena (Bercy)",
+  "arr": "12e",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": "🟢 En vente",
+  "why": "Le groupe d'acid jazz et de funk de Jay Kay pour deux soirs à Bercy.",
+  "links": [
+   {
+    "t": "Billets",
+    "u": "https://www.accorarena.com/fr/programmation/jamiroquai--33b3b",
+    "buy": true
+   }
+  ]
+ },
+ {
+  "cat": "concert",
+  "title": "Jean-Michel Jarre — La Seine Musicale",
+  "date": "2027-10-14",
+  "when": "Jeu 14 → sam 16 oct 2027",
+  "venue": "La Seine Musicale, Boulogne-Billancourt (92)",
+  "arr": "Île Seguin · métro Pont de Sèvres (ligne 9)",
+  "price": "voir billetterie",
+  "fav": false,
+  "free": false,
+  "status": "🔵 Annoncé",
+  "why": "Le pionnier de la musique électronique française pour trois soirs sur l'île Seguin.",
+  "links": [
+   {
+    "t": "Billetterie",
+    "u": "https://www.laseinemusicale.com/",
+    "buy": true
+   },
+   {
+    "t": "Infos",
+    "u": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/355359-jean-michel-jarre-in-concert-at-la-seine-musicale-in-paris-in-october-2027",
     "buy": false
    }
   ]
@@ -1476,5 +2273,5 @@ document.getElementById("q").addEventListener("input", ev => { query = ev.target
 buildFilters();
 render();
 </script>
-
-</body></html>
+</body>
+</html>
