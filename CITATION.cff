@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si cet outil vous a servi dans un travail publié, merci de le citer comme indiqué ci-dessous."
+type: software
+title: "Le Radar — Paris"
+abstract: >-
+  Chaque semaine, une sélection vérifiée de sorties parisiennes près de chez soi, pour renforcer le lien social, au cœur de la prévention.
+authors:
+  - family-names: Mazas
+    given-names: Baptiste
+repository-code: "https://github.com/baptistemazas-nutrition/le-radar-paris"
+url: "https://baptistemazas-nutrition.github.io/le-radar-paris/"
+keywords:
+  - prévention
+  - lien social
+  - Paris
