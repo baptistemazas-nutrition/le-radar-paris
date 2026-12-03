@@ -26,6 +26,14 @@ Les dates, lieux, prix et disponibilités sont vérifiés sur les sites et bille
 
 Site statique en un seul fichier (`index.html`), sans dépendance ni étape de construction, publié avec GitHub Pages.
 
+## Comment citer
+
+Pour citer Le Radar — Paris dans un article, une thèse ou un mémoire :
+
+Mazas B. Le Radar — Paris [logiciel en ligne]. 2026. https://github.com/baptistemazas-nutrition/le-radar-paris
+
+Le fichier [CITATION.cff](CITATION.cff) donne ces informations dans un format que lisent les gestionnaires de références comme Zotero ; sur GitHub, le bouton « Cite this repository » les met en forme (APA, BibTeX). Le code est archivé à long terme par [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/baptistemazas-nutrition/le-radar-paris).
+
 ## Propriété intellectuelle
 
 © 2026 Baptiste Mazas, tous droits réservés. Le Radar se consulte et se partage librement. Le code, les textes et le design ne peuvent être ni copiés, ni modifiés, ni redistribués, ni exploités commercialement sans mon accord écrit : voir la [licence](LICENSE).
